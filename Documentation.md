@@ -41,7 +41,7 @@ This will return an object providing you with the following information:
 
 Based on that, you can enable a label printing function in your web app. But this is not a requirement but soley a helper for you to build your web app more user friendly.
 
-The actual functionality is this:
+### Sending a Print Job
 
 ```javascript
 window.postMessage({
