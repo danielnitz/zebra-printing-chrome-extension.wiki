@@ -1,1 +1,1 @@
-Check out the [Documentation](../Documentation) page!
+Check out the [Documentation](../wiki/Documentation) page!
