@@ -1,8 +1,8 @@
-# How does it work?
+# Zebra Printing Chrome Extension
 
 This extension provides two functions:
 
-* Javascript API to integrate into your web app
+* Javascript API to integrate into your own web app
 * Utility page for quick one off printing
 
 ## Javascript API
