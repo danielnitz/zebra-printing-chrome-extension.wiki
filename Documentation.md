@@ -19,7 +19,7 @@ The Javascript API is simple to use. There are two components which will enable 
 
 ### Detecting the Presence of the Extension
 
-You can send a message in your web app's Javascript to detect the presence of the extension:
+If this extension is installed and successfully injected into your web page you can listen to a message it will send into every window:
 
 ```javascript
 window.addEventListener("message", function (event) {
