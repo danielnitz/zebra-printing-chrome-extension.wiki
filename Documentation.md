@@ -59,7 +59,9 @@ See for [index.html](../../blob/master/testing/index.html) a full working exampl
 
 ## Utility Page
 
-This page is quite simple. You enter your printer's local IP address in the "Printer Address" field and your ZPL code into "ZPL here.." and hit "PRINT". Your printer should print right away. If not:
+This page is quite simple. You can reach it by simply clicking on the Zebra Icon of the extension.
+
+You enter your printer's local IP address in the "Printer Address" field and your ZPL code into "ZPL here..." and hit "PRINT". Your printer should print right away. If not:
 
 * Check the print server is enabled on your printer. This can be checked by entering your printer's IP address in your browser. If the printer's status page shows up, it's all good.
 * Check your ZPL code. Quite often, there might be something wrong or missing in the ZPL code. Try if this code will print: `^XA^PW400^LL200^FO20,20^A0N,30,30^FDThis is a TEST^FS^XZ`
