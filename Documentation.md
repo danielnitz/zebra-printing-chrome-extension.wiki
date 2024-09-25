@@ -35,7 +35,7 @@ This will return an object providing you with the following information:
 ```javascript
 {
     ZebraPrintingExtensionId: "ndikjdigobmbieacjcgomahigeiobhbo",
-    ZebraPrintingVersion: "1.2"
+    ZebraPrintingVersion: "1.5"
 }
 ```
 
@@ -46,7 +46,7 @@ Based on that, you can enable a label printing function in your web app. But thi
 ```javascript
 window.postMessage({
     type: "zebra_print_label",
-    zpl: "^XA^PW400^LL200^FO20,20^A0N,30,30^FDThis is a TEST^FS^XZ",
+    zpl: "^XA^FO20,20^A0N,30,30^FDThis is a TEST^FS^XZ",
     url: "http://192.168.38.10/pstprnt"
 }, "*");
 ```
@@ -64,4 +64,4 @@ This page is quite simple. You can reach it by simply clicking on the Zebra Icon
 You enter your printer's local IP address in the "Printer Address" field and your ZPL code into "ZPL here..." and hit "PRINT". Your printer should print right away. If not:
 
 * Check the print server is enabled on your printer. This can be checked by entering your printer's IP address in your browser. If the printer's status page shows up, it's all good.
-* Check your ZPL code. Quite often, there might be something wrong or missing in the ZPL code. Try if this code will print: `^XA^PW400^LL200^FO20,20^A0N,30,30^FDThis is a TEST^FS^XZ`
+* Check your ZPL code. Quite often, there might be something wrong or missing in the ZPL code. Try if this code will print: `^XA^FO20,20^A0N,30,30^FDThis is a TEST^FS^XZ`
