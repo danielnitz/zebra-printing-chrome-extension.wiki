@@ -55,7 +55,7 @@ What we are doing here is sending (`window.postMessage()`) a message containing 
 
 Sadly, Zebra's printer only return 200 wether or not they were able to print. So there's no useful response we can provide as a reply to your message.
 
-See for [index.html](../../blob/master/testing/index.html) a full working example.
+See for [index.html](../../zebra-printing-chrome-extension/blob/master/testing/index.html) a full working example.
 
 ## Utility Page
 
